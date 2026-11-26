@@ -1,0 +1,81 @@
+{
+ "relations_compared": [
+  "customers",
+  "order_rank_demo",
+  "orders",
+  "raw_customers",
+  "raw_orders",
+  "raw_payments",
+  "stg_customers",
+  "stg_orders",
+  "stg_payments"
+ ],
+ "permutations": [
+  {
+   "seed": 1,
+   "changed_tables": {
+    "order_rank_demo": {
+     "rows_only_in_baseline": 37,
+     "rows_only_in_permuted": 37,
+     "row_count": [
+      99,
+      99
+     ]
+    }
+   }
+  },
+  {
+   "seed": 2,
+   "changed_tables": {
+    "order_rank_demo": {
+     "rows_only_in_baseline": 36,
+     "rows_only_in_permuted": 36,
+     "row_count": [
+      99,
+      99
+     ]
+    }
+   }
+  },
+  {
+   "seed": 3,
+   "changed_tables": {
+    "order_rank_demo": {
+     "rows_only_in_baseline": 28,
+     "rows_only_in_permuted": 28,
+     "row_count": [
+      99,
+      99
+     ]
+    }
+   }
+  },
+  {
+   "seed": 4,
+   "changed_tables": {
+    "order_rank_demo": {
+     "rows_only_in_baseline": 31,
+     "rows_only_in_permuted": 31,
+     "row_count": [
+      99,
+      99
+     ]
+    }
+   }
+  },
+  {
+   "seed": 5,
+   "changed_tables": {
+    "order_rank_demo": {
+     "rows_only_in_baseline": 36,
+     "rows_only_in_permuted": 36,
+     "row_count": [
+      99,
+      99
+     ]
+    }
+   }
+  }
+ ],
+ "verdict": "ORDER-DEPENDENT"
+}

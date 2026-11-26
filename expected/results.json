@@ -1,0 +1,3057 @@
+{
+ "episodes": {
+  "236f52a": {
+   "buggy_rev": "236f52a^",
+   "fixed_rev": "236f52a",
+   "date": "2024-06-18",
+   "N_rows_buggy": 6715,
+   "defective_rows": 6549,
+   "mass": 0.9753,
+   "attributed_tables": [
+    "condition_era",
+    "condition_occurrence",
+    "cost",
+    "death",
+    "device_exposure",
+    "drug_era",
+    "drug_exposure",
+    "measurement",
+    "observation",
+    "observation_period",
+    "payer_plan_period",
+    "person",
+    "procedure_occurrence",
+    "visit_detail",
+    "visit_occurrence"
+   ],
+   "defective_by_table": {
+    "condition_era": 59,
+    "condition_occurrence": 59,
+    "cost": 1840,
+    "death": 2,
+    "device_exposure": 3,
+    "drug_era": 62,
+    "drug_exposure": 663,
+    "measurement": 562,
+    "observation": 856,
+    "observation_period": 27,
+    "payer_plan_period": 1051,
+    "person": 27,
+    "procedure_occurrence": 144,
+    "visit_detail": 597,
+    "visit_occurrence": 597
+   },
+   "other_changes_same_commit": {},
+   "B_row_visible_per_row": 6549,
+   "B_row_by_table": {
+    "condition_era": 59,
+    "condition_occurrence": 59,
+    "cost": 1840,
+    "death": 2,
+    "device_exposure": 3,
+    "drug_era": 62,
+    "drug_exposure": 663,
+    "measurement": 562,
+    "observation": 856,
+    "observation_period": 27,
+    "payer_plan_period": 1051,
+    "person": 27,
+    "procedure_occurrence": 144,
+    "visit_detail": 597,
+    "visit_occurrence": 597
+   },
+   "missing_or_changed_in_buggy": {
+    "condition_era": 59,
+    "condition_occurrence": 59,
+    "cost": 809,
+    "death": 2,
+    "device_exposure": 3,
+    "drug_era": 62,
+    "drug_exposure": 663,
+    "measurement": 562,
+    "observation": 856,
+    "observation_period": 27,
+    "payer_plan_period": 1051,
+    "person": 27,
+    "procedure_occurrence": 144,
+    "visit_detail": 597,
+    "visit_occurrence": 597
+   },
+   "L0_tests_at_buggy_commit_detect": [],
+   "L0_tests_at_fix_commit_detect": [],
+   "L0_raw_fail_counts": {
+    "a_buggy": 1,
+    "a_fixed": 1,
+    "b_buggy": 1,
+    "b_fixed": 1
+   },
+   "PK_dups": {
+    "buggy": {},
+    "fixed": {}
+   },
+   "FK_orphans": {
+    "buggy": {},
+    "fixed": {}
+   },
+   "NK_dups": {
+    "buggy": {
+     "drug_exposure": 7,
+     "payer_plan_period": 40
+    },
+    "fixed": {
+     "drug_exposure": 7
+    }
+   },
+   "NK_detect": {
+    "payer_plan_period": [
+     40,
+     0
+    ]
+   },
+   "COUNT_oracle_detect": {
+    "cost": [
+     1840,
+     809
+    ]
+   },
+   "ROW_REVIEW_P": {
+    "n=30": 1.0,
+    "n=60": 1.0,
+    "n=300": 1.0
+   },
+   "ROW_REVIEW_P_best_single_table": {
+    "n=30": 1.0,
+    "n=60": 1.0,
+    "n=300": 1.0
+   }
+  },
+  "4b958b2": {
+   "buggy_rev": "4b958b2^",
+   "fixed_rev": "4b958b2",
+   "date": "2024-07-27",
+   "N_rows_buggy": 5774,
+   "defective_rows": 663,
+   "mass": 0.1148,
+   "attributed_tables": [
+    "drug_exposure"
+   ],
+   "defective_by_table": {
+    "drug_exposure": 663
+   },
+   "other_changes_same_commit": {
+    "cost": 3,
+    "visit_detail": 2,
+    "visit_occurrence": 2
+   },
+   "B_row_visible_per_row": 663,
+   "B_row_by_table": {
+    "drug_exposure": 663
+   },
+   "missing_or_changed_in_buggy": {
+    "cost": 1,
+    "drug_exposure": 663,
+    "visit_detail": 2,
+    "visit_occurrence": 2
+   },
+   "L0_tests_at_buggy_commit_detect": [],
+   "L0_tests_at_fix_commit_detect": [
+    "not_null_episode_episode_end_date",
+    "not_null_episode_episode_id",
+    "not_null_episode_episode_start_date",
+    "not_null_episode_person_id"
+   ],
+   "L0_raw_fail_counts": {
+    "a_buggy": 1,
+    "a_fixed": 1,
+    "b_buggy": 5,
+    "b_fixed": 1
+   },
+   "PK_dups": {
+    "buggy": {},
+    "fixed": {}
+   },
+   "FK_orphans": {
+    "buggy": {},
+    "fixed": {}
+   },
+   "NK_dups": {
+    "buggy": {
+     "drug_exposure": 7
+    },
+    "fixed": {
+     "drug_exposure": 7
+    }
+   },
+   "NK_detect": {},
+   "COUNT_oracle_detect": {},
+   "ROW_REVIEW_P": {
+    "n=30": 0.9745,
+    "n=60": 0.9994,
+    "n=300": 1.0
+   },
+   "ROW_REVIEW_P_best_single_table": {
+    "n=30": 1.0,
+    "n=60": 1.0,
+    "n=300": 1.0
+   }
+  },
+  "6383f36": {
+   "buggy_rev": "6383f36^",
+   "fixed_rev": "6383f36",
+   "date": "2025-09-28",
+   "N_rows_buggy": 6453,
+   "defective_rows": 3195,
+   "mass": 0.4951,
+   "attributed_tables": [
+    "care_site",
+    "drug_exposure",
+    "measurement",
+    "observation",
+    "payer_plan_period"
+   ],
+   "defective_by_table": {
+    "care_site": 63,
+    "drug_exposure": 663,
+    "measurement": 562,
+    "observation": 856,
+    "payer_plan_period": 1051
+   },
+   "other_changes_same_commit": {},
+   "B_row_visible_per_row": 3195,
+   "B_row_by_table": {
+    "care_site": 63,
+    "drug_exposure": 663,
+    "measurement": 562,
+    "observation": 856,
+    "payer_plan_period": 1051
+   },
+   "missing_or_changed_in_buggy": {
+    "care_site": 63,
+    "drug_exposure": 663,
+    "measurement": 562,
+    "observation": 856,
+    "payer_plan_period": 1051
+   },
+   "L0_tests_at_buggy_commit_detect": [],
+   "L0_tests_at_fix_commit_detect": [],
+   "L0_raw_fail_counts": {
+    "a_buggy": 0,
+    "a_fixed": 0,
+    "b_buggy": 1,
+    "b_fixed": 1
+   },
+   "PK_dups": {
+    "buggy": {},
+    "fixed": {}
+   },
+   "FK_orphans": {
+    "buggy": {},
+    "fixed": {}
+   },
+   "NK_dups": {
+    "buggy": {
+     "condition_occurrence": 1,
+     "drug_exposure": 18,
+     "visit_occurrence": 558,
+     "visit_detail": 4
+    },
+    "fixed": {
+     "condition_occurrence": 1,
+     "drug_exposure": 18,
+     "visit_occurrence": 558,
+     "visit_detail": 4
+    }
+   },
+   "NK_detect": {},
+   "COUNT_oracle_detect": {},
+   "ROW_REVIEW_P": {
+    "n=30": 1.0,
+    "n=60": 1.0,
+    "n=300": 1.0
+   },
+   "ROW_REVIEW_P_best_single_table": {
+    "n=30": 1.0,
+    "n=60": 1.0,
+    "n=300": 1.0
+   }
+  },
+  "89188d1": {
+   "buggy_rev": "89188d1^",
+   "fixed_rev": "89188d1",
+   "date": "2025-09-28",
+   "N_rows_buggy": 6453,
+   "defective_rows": 36,
+   "mass": 0.0056,
+   "attributed_tables": [
+    "measurement"
+   ],
+   "defective_by_table": {
+    "measurement": 36
+   },
+   "other_changes_same_commit": {},
+   "B_row_visible_per_row": 36,
+   "B_row_by_table": {
+    "measurement": 36
+   },
+   "missing_or_changed_in_buggy": {
+    "measurement": 36
+   },
+   "L0_tests_at_buggy_commit_detect": [],
+   "L0_tests_at_fix_commit_detect": [
+    "concept_record_completeness_measurement_unit_concept_id__7"
+   ],
+   "L0_raw_fail_counts": {
+    "a_buggy": 0,
+    "a_fixed": 0,
+    "b_buggy": 1,
+    "b_fixed": 0
+   },
+   "PK_dups": {
+    "buggy": {},
+    "fixed": {}
+   },
+   "FK_orphans": {
+    "buggy": {},
+    "fixed": {}
+   },
+   "NK_dups": {
+    "buggy": {
+     "condition_occurrence": 1,
+     "drug_exposure": 18,
+     "visit_occurrence": 558,
+     "visit_detail": 4
+    },
+    "fixed": {
+     "condition_occurrence": 1,
+     "drug_exposure": 18,
+     "visit_occurrence": 558,
+     "visit_detail": 4
+    }
+   },
+   "NK_detect": {},
+   "COUNT_oracle_detect": {},
+   "ROW_REVIEW_P": {
+    "n=30": 0.1548,
+    "n=60": 0.2862,
+    "n=300": 0.8207
+   },
+   "ROW_REVIEW_P_best_single_table": {
+    "n=30": 0.8701,
+    "n=60": 0.9851,
+    "n=300": 1.0
+   }
+  },
+  "ae79114": {
+   "buggy_rev": "ae79114^",
+   "fixed_rev": "ae79114",
+   "date": "2024-10-05",
+   "N_rows_buggy": 5774,
+   "defective_rows": 143,
+   "mass": 0.0248,
+   "attributed_tables": [
+    "cost"
+   ],
+   "defective_by_table": {
+    "cost": 143
+   },
+   "other_changes_same_commit": {
+    "measurement": 463
+   },
+   "B_row_visible_per_row": 143,
+   "B_row_by_table": {
+    "cost": 143
+   },
+   "missing_or_changed_in_buggy": {
+    "cost": 143,
+    "measurement": 463
+   },
+   "L0_tests_at_buggy_commit_detect": [],
+   "L0_tests_at_fix_commit_detect": [],
+   "L0_raw_fail_counts": {
+    "a_buggy": 0,
+    "a_fixed": 0,
+    "b_buggy": 0,
+    "b_fixed": 0
+   },
+   "PK_dups": {
+    "buggy": {},
+    "fixed": {}
+   },
+   "FK_orphans": {
+    "buggy": {},
+    "fixed": {}
+   },
+   "NK_dups": {
+    "buggy": {
+     "drug_exposure": 7
+    },
+    "fixed": {
+     "drug_exposure": 7
+    }
+   },
+   "NK_detect": {},
+   "COUNT_oracle_detect": {},
+   "ROW_REVIEW_P": {
+    "n=30": 0.5296,
+    "n=60": 0.7796,
+    "n=300": 0.9996
+   },
+   "ROW_REVIEW_P_best_single_table": {
+    "n=30": 0.9974,
+    "n=60": 1.0,
+    "n=300": 1.0
+   }
+  },
+  "d2a21bc": {
+   "buggy_rev": "d2a21bc^",
+   "fixed_rev": "d2a21bc",
+   "date": "2025-04-19",
+   "N_rows_buggy": 6503,
+   "defective_rows": 58,
+   "mass": 0.0089,
+   "attributed_tables": [
+    "condition_era",
+    "condition_occurrence",
+    "cost",
+    "drug_era",
+    "drug_exposure",
+    "observation",
+    "visit_detail"
+   ],
+   "defective_by_table": {
+    "condition_era": 5,
+    "condition_occurrence": 11,
+    "cost": 18,
+    "drug_era": 3,
+    "drug_exposure": 5,
+    "observation": 3,
+    "visit_detail": 13
+   },
+   "other_changes_same_commit": {},
+   "B_row_visible_per_row": 8,
+   "B_row_by_table": {
+    "condition_era": 5,
+    "drug_era": 3
+   },
+   "missing_or_changed_in_buggy": {
+    "condition_era": 5,
+    "drug_era": 3
+   },
+   "L0_tests_at_buggy_commit_detect": [],
+   "L0_tests_at_fix_commit_detect": [],
+   "L0_raw_fail_counts": {
+    "a_buggy": 0,
+    "a_fixed": 0,
+    "b_buggy": 0,
+    "b_fixed": 0
+   },
+   "PK_dups": {
+    "buggy": {},
+    "fixed": {}
+   },
+   "FK_orphans": {
+    "buggy": {},
+    "fixed": {}
+   },
+   "NK_dups": {
+    "buggy": {
+     "condition_occurrence": 12,
+     "drug_exposure": 23,
+     "observation": 3,
+     "visit_occurrence": 556,
+     "visit_detail": 18
+    },
+    "fixed": {
+     "condition_occurrence": 1,
+     "drug_exposure": 18,
+     "visit_occurrence": 556,
+     "visit_detail": 5
+    }
+   },
+   "NK_detect": {
+    "condition_occurrence": [
+     12,
+     1
+    ],
+    "drug_exposure": [
+     23,
+     18
+    ],
+    "observation": [
+     3,
+     0
+    ],
+    "visit_detail": [
+     18,
+     5
+    ]
+   },
+   "COUNT_oracle_detect": {
+    "condition_occurrence": [
+     70,
+     59
+    ],
+    "cost": [
+     1429,
+     1411
+    ],
+    "drug_exposure": [
+     668,
+     663
+    ],
+    "observation": [
+     859,
+     856
+    ],
+    "visit_detail": [
+     617,
+     604
+    ]
+   },
+   "ROW_REVIEW_P": {
+    "n=30": 0.0363,
+    "n=60": 0.0715,
+    "n=300": 0.3148
+   },
+   "ROW_REVIEW_P_best_single_table": {
+    "n=30": 0.9763,
+    "n=60": 1.0,
+    "n=300": 1.0
+   }
+  },
+  "d9cb0f8": {
+   "buggy_rev": "d9cb0f8^",
+   "fixed_rev": "d9cb0f8",
+   "date": "2025-09-14",
+   "N_rows_buggy": 6453,
+   "defective_rows": 3681,
+   "mass": 0.5704,
+   "attributed_tables": [
+    "condition_occurrence",
+    "drug_exposure",
+    "location",
+    "measurement",
+    "observation",
+    "procedure_occurrence",
+    "provider",
+    "visit_detail",
+    "visit_occurrence"
+   ],
+   "defective_by_table": {
+    "condition_occurrence": 59,
+    "drug_exposure": 663,
+    "location": 23,
+    "measurement": 562,
+    "observation": 856,
+    "procedure_occurrence": 144,
+    "provider": 166,
+    "visit_detail": 604,
+    "visit_occurrence": 604
+   },
+   "other_changes_same_commit": {},
+   "B_row_visible_per_row": 3681,
+   "B_row_by_table": {
+    "condition_occurrence": 59,
+    "drug_exposure": 663,
+    "location": 23,
+    "measurement": 562,
+    "observation": 856,
+    "procedure_occurrence": 144,
+    "provider": 166,
+    "visit_detail": 604,
+    "visit_occurrence": 604
+   },
+   "missing_or_changed_in_buggy": {
+    "condition_occurrence": 59,
+    "drug_exposure": 663,
+    "location": 23,
+    "measurement": 562,
+    "observation": 856,
+    "procedure_occurrence": 144,
+    "provider": 166,
+    "visit_detail": 604,
+    "visit_occurrence": 604
+   },
+   "L0_tests_at_buggy_commit_detect": [],
+   "L0_tests_at_fix_commit_detect": [
+    "concept_record_completeness_condition_occurrence_condition_status_concept_id__5",
+    "concept_record_completeness_measurement_unit_concept_id__5",
+    "concept_record_completeness_visit_detail_admitted_from_concept_id__5",
+    "concept_record_completeness_visit_detail_discharged_to_concept_id__5",
+    "concept_record_completeness_visit_occurrence_admitted_from_concept_id__5",
+    "concept_record_completeness_visit_occurrence_discharged_to_concept_id__5",
+    "dbt_expectations_expect_column_value_lengths_to_be_between_location_zip__9__zip_is_not_null__False",
+    "dbt_utils_relationships_where_observation_observation_type_concept_id__concept_id__observation_type_concept_id_0__ref_concept___standard_concept_S_AND_invalid_reason_IS_NULL"
+   ],
+   "L0_raw_fail_counts": {
+    "a_buggy": 0,
+    "a_fixed": 0,
+    "b_buggy": 8,
+    "b_fixed": 0
+   },
+   "PK_dups": {
+    "buggy": {},
+    "fixed": {}
+   },
+   "FK_orphans": {
+    "buggy": {},
+    "fixed": {}
+   },
+   "NK_dups": {
+    "buggy": {
+     "condition_occurrence": 1,
+     "drug_exposure": 18,
+     "visit_occurrence": 558,
+     "visit_detail": 4
+    },
+    "fixed": {
+     "condition_occurrence": 1,
+     "drug_exposure": 18,
+     "visit_occurrence": 558,
+     "visit_detail": 4
+    }
+   },
+   "NK_detect": {},
+   "COUNT_oracle_detect": {},
+   "ROW_REVIEW_P": {
+    "n=30": 1.0,
+    "n=60": 1.0,
+    "n=300": 1.0
+   },
+   "ROW_REVIEW_P_best_single_table": {
+    "n=30": 1.0,
+    "n=60": 1.0,
+    "n=300": 1.0
+   }
+  }
+ },
+ "shuffle": {
+  "236f52a": {
+   "date": "2024-06-18",
+   "n_seeds": 5,
+   "n_seeds_changed": 4,
+   "rows_changed_min_max": [
+    0,
+    19
+   ],
+   "tables": [
+    "cost",
+    "visit_detail",
+    "visit_occurrence"
+   ],
+   "n_seeds_count_changed": 2,
+   "PK_dups_s0": {},
+   "FK_orphans_s0": {},
+   "NK_dups_s0": {
+    "drug_exposure": 7
+   },
+   "per_seed": [
+    {
+     "seed": 1,
+     "rows_changed": 19,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       808,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 3,
+     "rows_changed": 12,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {}
+    },
+    {
+     "seed": 4,
+     "rows_changed": 15,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       808,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 5,
+     "rows_changed": 12,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {}
+    }
+   ]
+  },
+  "236f52a^": {
+   "date": "2024-06-14",
+   "n_seeds": 20,
+   "n_seeds_changed": 19,
+   "rows_changed_min_max": [
+    0,
+    73
+   ],
+   "tables": [
+    "cost",
+    "visit_detail",
+    "visit_occurrence"
+   ],
+   "n_seeds_count_changed": 13,
+   "PK_dups_s0": {},
+   "FK_orphans_s0": {},
+   "NK_dups_s0": {
+    "drug_exposure": 7,
+    "payer_plan_period": 40
+   },
+   "per_seed": [
+    {
+     "seed": 1,
+     "rows_changed": 33,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       1838,
+       1835
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 3,
+     "rows_changed": 20,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {}
+    },
+    {
+     "seed": 4,
+     "rows_changed": 22,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       1838,
+       1836
+      ]
+     }
+    },
+    {
+     "seed": 5,
+     "rows_changed": 20,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {}
+    },
+    {
+     "seed": 6,
+     "rows_changed": 6,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       1838,
+       1836
+      ]
+     }
+    },
+    {
+     "seed": 7,
+     "rows_changed": 71,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       1838,
+       1837
+      ]
+     }
+    },
+    {
+     "seed": 8,
+     "rows_changed": 35,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       1838,
+       1833
+      ]
+     }
+    },
+    {
+     "seed": 9,
+     "rows_changed": 51,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       1838,
+       1837
+      ]
+     }
+    },
+    {
+     "seed": 10,
+     "rows_changed": 44,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {}
+    },
+    {
+     "seed": 11,
+     "rows_changed": 33,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       1838,
+       1835
+      ]
+     }
+    },
+    {
+     "seed": 12,
+     "rows_changed": 60,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {}
+    },
+    {
+     "seed": 13,
+     "rows_changed": 58,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       1838,
+       1840
+      ]
+     }
+    },
+    {
+     "seed": 14,
+     "rows_changed": 13,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       1838,
+       1835
+      ]
+     }
+    },
+    {
+     "seed": 15,
+     "rows_changed": 71,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       1838,
+       1837
+      ]
+     }
+    },
+    {
+     "seed": 16,
+     "rows_changed": 58,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       1838,
+       1840
+      ]
+     }
+    },
+    {
+     "seed": 17,
+     "rows_changed": 6,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       1838,
+       1836
+      ]
+     }
+    },
+    {
+     "seed": 18,
+     "rows_changed": 20,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {}
+    },
+    {
+     "seed": 19,
+     "rows_changed": 73,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       1838,
+       1835
+      ]
+     }
+    },
+    {
+     "seed": 20,
+     "rows_changed": 44,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {}
+    }
+   ]
+  },
+  "33fdbfa": {
+   "date": "2026-05-22",
+   "n_seeds": 20,
+   "n_seeds_changed": 0,
+   "rows_changed_min_max": [
+    0,
+    0
+   ],
+   "tables": [],
+   "n_seeds_count_changed": 0,
+   "PK_dups_s0": {},
+   "FK_orphans_s0": {},
+   "NK_dups_s0": {
+    "condition_occurrence": 1,
+    "drug_exposure": 18,
+    "visit_occurrence": 558,
+    "visit_detail": 4
+   },
+   "per_seed": [
+    {
+     "seed": 1,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 2,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 3,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 4,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 5,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 6,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 7,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 8,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 9,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 10,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 11,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 12,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 13,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 14,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 15,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 16,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 17,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 18,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 19,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 20,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    }
+   ]
+  },
+  "4b958b2": {
+   "date": "2024-07-27",
+   "n_seeds": 5,
+   "n_seeds_changed": 5,
+   "rows_changed_min_max": [
+    21,
+    33
+   ],
+   "tables": [
+    "cost",
+    "visit_detail",
+    "visit_occurrence"
+   ],
+   "n_seeds_count_changed": 5,
+   "PK_dups_s0": {},
+   "FK_orphans_s0": {},
+   "NK_dups_s0": {
+    "drug_exposure": 7
+   },
+   "per_seed": [
+    {
+     "seed": 1,
+     "rows_changed": 28,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "rows_changed": 33,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 3,
+     "rows_changed": 21,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 4,
+     "rows_changed": 26,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 5,
+     "rows_changed": 21,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    }
+   ]
+  },
+  "4b958b2^": {
+   "date": "2024-07-04",
+   "n_seeds": 20,
+   "n_seeds_changed": 18,
+   "rows_changed_min_max": [
+    0,
+    40
+   ],
+   "tables": [
+    "cost",
+    "visit_detail",
+    "visit_occurrence"
+   ],
+   "n_seeds_count_changed": 18,
+   "PK_dups_s0": {},
+   "FK_orphans_s0": {},
+   "NK_dups_s0": {
+    "drug_exposure": 7
+   },
+   "per_seed": [
+    {
+     "seed": 1,
+     "rows_changed": 28,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "rows_changed": 33,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 3,
+     "rows_changed": 21,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 4,
+     "rows_changed": 26,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 5,
+     "rows_changed": 21,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 6,
+     "rows_changed": 38,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 7,
+     "rows_changed": 40,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 8,
+     "rows_changed": 33,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       806
+      ]
+     }
+    },
+    {
+     "seed": 9,
+     "rows_changed": 19,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 10,
+     "rows_changed": 17,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 11,
+     "rows_changed": 28,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 12,
+     "rows_changed": 5,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 13,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 14,
+     "rows_changed": 40,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 15,
+     "rows_changed": 7,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 16,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 17,
+     "rows_changed": 38,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 18,
+     "rows_changed": 21,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 19,
+     "rows_changed": 12,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 20,
+     "rows_changed": 17,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    }
+   ]
+  },
+  "6383f36": {
+   "date": "2025-09-28",
+   "n_seeds": 5,
+   "n_seeds_changed": 0,
+   "rows_changed_min_max": [
+    0,
+    0
+   ],
+   "tables": [],
+   "n_seeds_count_changed": 0,
+   "PK_dups_s0": {},
+   "FK_orphans_s0": {},
+   "NK_dups_s0": {
+    "condition_occurrence": 1,
+    "drug_exposure": 18,
+    "visit_occurrence": 558,
+    "visit_detail": 4
+   },
+   "per_seed": [
+    {
+     "seed": 1,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 2,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 3,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 4,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 5,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    }
+   ]
+  },
+  "6383f36^": {
+   "date": "2025-09-14",
+   "n_seeds": 5,
+   "n_seeds_changed": 0,
+   "rows_changed_min_max": [
+    0,
+    0
+   ],
+   "tables": [],
+   "n_seeds_count_changed": 0,
+   "PK_dups_s0": {},
+   "FK_orphans_s0": {},
+   "NK_dups_s0": {
+    "condition_occurrence": 1,
+    "drug_exposure": 18,
+    "visit_occurrence": 558,
+    "visit_detail": 4
+   },
+   "per_seed": [
+    {
+     "seed": 1,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 2,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 3,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 4,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 5,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    }
+   ]
+  },
+  "89188d1": {
+   "date": "2025-09-28",
+   "n_seeds": 5,
+   "n_seeds_changed": 0,
+   "rows_changed_min_max": [
+    0,
+    0
+   ],
+   "tables": [],
+   "n_seeds_count_changed": 0,
+   "PK_dups_s0": {},
+   "FK_orphans_s0": {},
+   "NK_dups_s0": {
+    "condition_occurrence": 1,
+    "drug_exposure": 18,
+    "visit_occurrence": 558,
+    "visit_detail": 4
+   },
+   "per_seed": [
+    {
+     "seed": 1,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 2,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 3,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 4,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 5,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    }
+   ]
+  },
+  "89188d1^": {
+   "date": "2025-09-28",
+   "n_seeds": 5,
+   "n_seeds_changed": 0,
+   "rows_changed_min_max": [
+    0,
+    0
+   ],
+   "tables": [],
+   "n_seeds_count_changed": 0,
+   "PK_dups_s0": {},
+   "FK_orphans_s0": {},
+   "NK_dups_s0": {
+    "condition_occurrence": 1,
+    "drug_exposure": 18,
+    "visit_occurrence": 558,
+    "visit_detail": 4
+   },
+   "per_seed": [
+    {
+     "seed": 1,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 2,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 3,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 4,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 5,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    }
+   ]
+  },
+  "9b27fa1": {
+   "date": "2025-01-25",
+   "n_seeds": 20,
+   "n_seeds_changed": 0,
+   "rows_changed_min_max": [
+    0,
+    0
+   ],
+   "tables": [],
+   "n_seeds_count_changed": 0,
+   "PK_dups_s0": {},
+   "FK_orphans_s0": {},
+   "NK_dups_s0": {
+    "condition_occurrence": 1,
+    "drug_exposure": 18,
+    "visit_occurrence": 556,
+    "visit_detail": 18
+   },
+   "per_seed": [
+    {
+     "seed": 1,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 2,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 3,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 4,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 5,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 6,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 7,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 8,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 9,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 10,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 11,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 12,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 13,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 14,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 15,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 16,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 17,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 18,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 19,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 20,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    }
+   ]
+  },
+  "9b27fa1^": {
+   "date": "2025-01-19",
+   "n_seeds": 20,
+   "n_seeds_changed": 18,
+   "rows_changed_min_max": [
+    0,
+    28
+   ],
+   "tables": [
+    "cost"
+   ],
+   "n_seeds_count_changed": 18,
+   "PK_dups_s0": {},
+   "FK_orphans_s0": {},
+   "NK_dups_s0": {
+    "drug_exposure": 7,
+    "visit_occurrence": 3,
+    "visit_detail": 3
+   },
+   "per_seed": [
+    {
+     "seed": 1,
+     "rows_changed": 20,
+     "tables": [
+      "cost"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "rows_changed": 25,
+     "tables": [
+      "cost"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 3,
+     "rows_changed": 17,
+     "tables": [
+      "cost"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 4,
+     "rows_changed": 18,
+     "tables": [
+      "cost"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 5,
+     "rows_changed": 17,
+     "tables": [
+      "cost"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 6,
+     "rows_changed": 26,
+     "tables": [
+      "cost"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 7,
+     "rows_changed": 3,
+     "tables": [
+      "cost"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 8,
+     "rows_changed": 21,
+     "tables": [
+      "cost"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       806
+      ]
+     }
+    },
+    {
+     "seed": 9,
+     "rows_changed": 11,
+     "tables": [
+      "cost"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 10,
+     "rows_changed": 9,
+     "tables": [
+      "cost"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 11,
+     "rows_changed": 20,
+     "tables": [
+      "cost"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 12,
+     "rows_changed": 1,
+     "tables": [
+      "cost"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 13,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 14,
+     "rows_changed": 28,
+     "tables": [
+      "cost"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 15,
+     "rows_changed": 28,
+     "tables": [
+      "cost"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 16,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 17,
+     "rows_changed": 26,
+     "tables": [
+      "cost"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 18,
+     "rows_changed": 17,
+     "tables": [
+      "cost"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 19,
+     "rows_changed": 4,
+     "tables": [
+      "cost"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 20,
+     "rows_changed": 9,
+     "tables": [
+      "cost"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    }
+   ]
+  },
+  "ae79114": {
+   "date": "2024-10-05",
+   "n_seeds": 5,
+   "n_seeds_changed": 5,
+   "rows_changed_min_max": [
+    21,
+    33
+   ],
+   "tables": [
+    "cost",
+    "visit_detail",
+    "visit_occurrence"
+   ],
+   "n_seeds_count_changed": 5,
+   "PK_dups_s0": {},
+   "FK_orphans_s0": {},
+   "NK_dups_s0": {
+    "drug_exposure": 7
+   },
+   "per_seed": [
+    {
+     "seed": 1,
+     "rows_changed": 28,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "rows_changed": 33,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 3,
+     "rows_changed": 21,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 4,
+     "rows_changed": 26,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 5,
+     "rows_changed": 21,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    }
+   ]
+  },
+  "ae79114^": {
+   "date": "2024-10-05",
+   "n_seeds": 20,
+   "n_seeds_changed": 18,
+   "rows_changed_min_max": [
+    0,
+    40
+   ],
+   "tables": [
+    "cost",
+    "visit_detail",
+    "visit_occurrence"
+   ],
+   "n_seeds_count_changed": 18,
+   "PK_dups_s0": {},
+   "FK_orphans_s0": {},
+   "NK_dups_s0": {
+    "drug_exposure": 7
+   },
+   "per_seed": [
+    {
+     "seed": 1,
+     "rows_changed": 28,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "rows_changed": 33,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 3,
+     "rows_changed": 21,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 4,
+     "rows_changed": 26,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 5,
+     "rows_changed": 21,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 6,
+     "rows_changed": 38,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 7,
+     "rows_changed": 7,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 8,
+     "rows_changed": 33,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       806
+      ]
+     }
+    },
+    {
+     "seed": 9,
+     "rows_changed": 19,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 10,
+     "rows_changed": 17,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 11,
+     "rows_changed": 28,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 12,
+     "rows_changed": 5,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 13,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 14,
+     "rows_changed": 40,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 15,
+     "rows_changed": 7,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 16,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 17,
+     "rows_changed": 38,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 18,
+     "rows_changed": 21,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 19,
+     "rows_changed": 12,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 20,
+     "rows_changed": 17,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    }
+   ]
+  },
+  "c2bf3ea": {
+   "date": "2024-10-06",
+   "n_seeds": 20,
+   "n_seeds_changed": 18,
+   "rows_changed_min_max": [
+    0,
+    40
+   ],
+   "tables": [
+    "cost",
+    "visit_detail",
+    "visit_occurrence"
+   ],
+   "n_seeds_count_changed": 18,
+   "PK_dups_s0": {},
+   "FK_orphans_s0": {},
+   "NK_dups_s0": {
+    "drug_exposure": 7
+   },
+   "per_seed": [
+    {
+     "seed": 1,
+     "rows_changed": 28,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 2,
+     "rows_changed": 33,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 3,
+     "rows_changed": 21,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 4,
+     "rows_changed": 26,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 5,
+     "rows_changed": 21,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 6,
+     "rows_changed": 38,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 7,
+     "rows_changed": 7,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 8,
+     "rows_changed": 33,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       806
+      ]
+     }
+    },
+    {
+     "seed": 9,
+     "rows_changed": 19,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 10,
+     "rows_changed": 17,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 11,
+     "rows_changed": 28,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 12,
+     "rows_changed": 5,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 13,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 14,
+     "rows_changed": 40,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 15,
+     "rows_changed": 7,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 16,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 17,
+     "rows_changed": 38,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 18,
+     "rows_changed": 21,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    },
+    {
+     "seed": 19,
+     "rows_changed": 12,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       807
+      ]
+     }
+    },
+    {
+     "seed": 20,
+     "rows_changed": 17,
+     "tables": [
+      "cost",
+      "visit_detail",
+      "visit_occurrence"
+     ],
+     "count_changes": {
+      "cost": [
+       809,
+       808
+      ]
+     }
+    }
+   ]
+  },
+  "d2a21bc": {
+   "date": "2025-04-19",
+   "n_seeds": 5,
+   "n_seeds_changed": 0,
+   "rows_changed_min_max": [
+    0,
+    0
+   ],
+   "tables": [],
+   "n_seeds_count_changed": 0,
+   "PK_dups_s0": {},
+   "FK_orphans_s0": {},
+   "NK_dups_s0": {
+    "condition_occurrence": 1,
+    "drug_exposure": 18,
+    "visit_occurrence": 556,
+    "visit_detail": 5
+   },
+   "per_seed": [
+    {
+     "seed": 1,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 2,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 3,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 4,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 5,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    }
+   ]
+  },
+  "d2a21bc^": {
+   "date": "2025-02-01",
+   "n_seeds": 5,
+   "n_seeds_changed": 0,
+   "rows_changed_min_max": [
+    0,
+    0
+   ],
+   "tables": [],
+   "n_seeds_count_changed": 0,
+   "PK_dups_s0": {},
+   "FK_orphans_s0": {},
+   "NK_dups_s0": {
+    "condition_occurrence": 12,
+    "drug_exposure": 23,
+    "observation": 3,
+    "visit_occurrence": 556,
+    "visit_detail": 18
+   },
+   "per_seed": [
+    {
+     "seed": 1,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 2,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 3,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 4,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 5,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    }
+   ]
+  },
+  "d9cb0f8": {
+   "date": "2025-09-14",
+   "n_seeds": 5,
+   "n_seeds_changed": 0,
+   "rows_changed_min_max": [
+    0,
+    0
+   ],
+   "tables": [],
+   "n_seeds_count_changed": 0,
+   "PK_dups_s0": {},
+   "FK_orphans_s0": {},
+   "NK_dups_s0": {
+    "condition_occurrence": 1,
+    "drug_exposure": 18,
+    "visit_occurrence": 558,
+    "visit_detail": 4
+   },
+   "per_seed": [
+    {
+     "seed": 1,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 2,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 3,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 4,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 5,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    }
+   ]
+  },
+  "d9cb0f8^": {
+   "date": "2025-09-14",
+   "n_seeds": 5,
+   "n_seeds_changed": 0,
+   "rows_changed_min_max": [
+    0,
+    0
+   ],
+   "tables": [],
+   "n_seeds_count_changed": 0,
+   "PK_dups_s0": {},
+   "FK_orphans_s0": {},
+   "NK_dups_s0": {
+    "condition_occurrence": 1,
+    "drug_exposure": 18,
+    "visit_occurrence": 558,
+    "visit_detail": 4
+   },
+   "per_seed": [
+    {
+     "seed": 1,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 2,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 3,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 4,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    },
+    {
+     "seed": 5,
+     "rows_changed": 0,
+     "tables": [],
+     "count_changes": {}
+    }
+   ]
+  }
+ }
+}

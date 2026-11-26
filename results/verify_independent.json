@@ -1,0 +1,32 @@
+{
+ "89188d1": {
+  "defective": 36,
+  "per_row_visible": 36
+ },
+ "ae79114": {
+  "defective": 143,
+  "per_row_visible": 143
+ },
+ "4b958b2": {
+  "defective": 663,
+  "per_row_visible": 663
+ },
+ "d2a21bc": {
+  "defective": 58,
+  "per_row_visible": 8
+ },
+ "shuffle_9b27fa1_p": "18/20",
+ "shuffle_9b27fa1": "0/20",
+ "shuffle_33fdbfa": "0/20",
+ "shuffle_236f52a_p": "18/20",
+ "shuffle_c2bf3ea": "19/20",
+ "tests_at_buggy_commit_detecting": {
+  "ae79114": 0,
+  "4b958b2": 0,
+  "6383f36": 0,
+  "89188d1": 0,
+  "236f52a": 0,
+  "d2a21bc": 0,
+  "d9cb0f8": 0
+ }
+}

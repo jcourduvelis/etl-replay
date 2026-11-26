@@ -1,0 +1,9 @@
+episode,fix_commit,fix_date,kind,mechanism,notes,defect_tables,attribution_note
+E1,89188d1,2025-09-28,sparse,Unit concept mapping omitted for some measurement rows,,measurement,
+E2,6383f36,2025-09-28,whole-column,0 used instead of NULL for optional concept fields (OMOP convention),commit labelled 'dqd fixes',*,
+E3,d9cb0f8,2025-09-14,whole-column,Wrong observation type concept; provider specialty mapping; zip format; 0-vs-NULL,commit labelled 'Add more DQD tests',*,
+E4,d2a21bc,2025-04-19,sparse,Join fan-out duplicates event rows,,condition_occurrence;cost;drug_exposure;observation;visit_detail;condition_era;drug_era,
+E5,ae79114,2024-10-05,sparse,Timestamp-vs-date join predicate under-attributes cost rows,silent fix inside a refactor commit ('move casts'),cost,"measurement diffs (463 rows) are a co-occurring FLOAT->DECIMAL(18,3) precision change, not this defect"
+E6,4b958b2,2024-07-27,whole-column,0 instead of NULL for refills/quantity/days_supply,commit labelled 'fixes from dqd run',drug_exposure,cost/visit diffs are E8 order-dependence contamination (shuffle-unstable tables at this revision)
+E7,236f52a,2024-06-18,whole-column,Datetimes typed as dates; gap_days formula; truncation collisions,,*,whole-database typing change; cost/visit diffs also partly E8 contamination
+E8,9b27fa1,2025-01-25,sparse,Order-dependent ROW_NUMBER tie-breaking changes visit/cost content,latent; 'fix' is part of a visit refactor; lifetime measured by shuffle test,,

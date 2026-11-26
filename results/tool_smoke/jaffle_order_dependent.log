@@ -1,0 +1,8 @@
+permuting 3 seed file(s); building baseline + 5 permutations in /tmp/dbt_order_check_8me96pvg ...
+comparing 9 relations: customers, order_rank_demo, orders, raw_customers, raw_orders, raw_payments, stg_customers, stg_orders, stg_payments
+  permutation seed=1: order_rank_demo (-37/+37)
+  permutation seed=2: order_rank_demo (-36/+36)
+  permutation seed=3: order_rank_demo (-28/+28)
+  permutation seed=4: order_rank_demo (-31/+31)
+  permutation seed=5: order_rank_demo (-36/+36)
+ORDER-DEPENDENT: 5/5 permutations changed output content

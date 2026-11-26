@@ -1,0 +1,8 @@
+permuting 3 seed file(s); building baseline + 5 permutations in /tmp/dbt_order_check_w20wnksa ...
+comparing 8 relations: customers, orders, raw_customers, raw_orders, raw_payments, stg_customers, stg_orders, stg_payments
+  permutation seed=1: no change
+  permutation seed=2: no change
+  permutation seed=3: no change
+  permutation seed=4: no change
+  permutation seed=5: no change
+ORDER-INVARIANT (under the tested permutations): 0/5 permutations changed output content

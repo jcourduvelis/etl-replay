@@ -1,0 +1,10 @@
+etl-replay
+Copyright 2026 John Courduvelis
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This package contains no third-party source code. At run time it clones
+OHDSI/dbt-synthea (Apache-2.0) and the dbt packages dbt-utils, dbt-expectations
+and dbt-date (all Apache-2.0) at the commits pinned in pins.env; they are not
+redistributed here. results/ and expected/ contain numbers and test names derived
+from building dbt-synthea on its bundled synthetic (Synthea) seed data.

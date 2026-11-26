@@ -1,0 +1,37 @@
+{
+ "relations_compared": [
+  "customers",
+  "notes_demo",
+  "orders",
+  "raw_customers",
+  "raw_notes",
+  "raw_orders",
+  "raw_payments",
+  "stg_customers",
+  "stg_orders",
+  "stg_payments"
+ ],
+ "permutations": [
+  {
+   "seed": 1,
+   "changed_tables": {}
+  },
+  {
+   "seed": 2,
+   "changed_tables": {}
+  },
+  {
+   "seed": 3,
+   "changed_tables": {}
+  },
+  {
+   "seed": 4,
+   "changed_tables": {}
+  },
+  {
+   "seed": 5,
+   "changed_tables": {}
+  }
+ ],
+ "verdict": "ORDER-INVARIANT (under the tested permutations)"
+}

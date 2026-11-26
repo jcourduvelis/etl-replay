@@ -1,0 +1,6 @@
+# Second environment used only for the jaffle_shop smoke cases (that project requires dbt-core >= 1.11)
+dbt-core==1.11.17
+dbt-duckdb==1.11.1
+dbt-adapters==1.24.6
+dbt-common==1.39.0
+duckdb==2.0.1
