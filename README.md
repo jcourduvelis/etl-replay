@@ -2,7 +2,7 @@
 
 Status: **Reproducible research artifact for an empirical case study; not peer-reviewed.**
 
-> This is an exploratory case study and prototype. It replays eight historical fixes in one synthetic clinical-data pipeline and examines which checks detected the > > > associated output changes. It also includes a checker for a narrow setup: dbt projects using DuckDB and CSV seed inputs. It is not a general-purpose pipeline testing > tool or a new testing method.
+> This is an exploratory case study and prototype. It replays eight historical fixes in one synthetic clinical-data pipeline and examines which checks detected the associated output changes. It also includes a checker for a narrow setup: dbt projects using DuckDB and CSV seed inputs. It is not a general-purpose pipeline testing > tool or a new testing method.
 
 > **Scope.** The study covers 8 replayed defects in one open-source ETL (dbt-synthea)
 > on a 27-patient synthetic dataset. The included checker, `tools/dbt_order_check.py`,
@@ -144,7 +144,7 @@ are documented in `NOTES.md`.
 - `tools/smoke_fixtures/` — fixtures used in the smoke demonstration (positive control, quoted-newline seed)
 - `tools/tests/test_order_check.py` — unit tests for the tool's comparison logic
 - `scripts/smoke.sh`, `requirements-smoke.txt` — the 10-case smoke suite and its environment
-- `LICENSE`, `NOTICE` — Apache-2.0; copyright holder and third-party statement in NOTICE (author to confirm before publishing)
+- `LICENSE`, `NOTICE` — Apache-2.0; copyright holder and third-party statement in NOTICE
 - `scripts/compare.py` — compare a run to `expected/` (see NOTES.md on nondeterminism)
 - `evidence/e5_runs/` — all three recorded E5 confound-check runs (18 pairs) with a table
 - `RUN_LOG.md`, `logs/` — exactly what was run in the final verification, including failed attempts
